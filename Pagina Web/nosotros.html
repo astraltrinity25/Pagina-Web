@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>CromaChip | Nosotros</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.about-hero{
+    padding:100px 20px;
+    text-align:center;
+    background:linear-gradient(135deg,#0f0f1f,#141438);
+}
+
+.about-hero h1{
+    font-size:45px;
+    background: linear-gradient(to right,#00f0ff,#7a00ff);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.cards-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:40px;
+    padding:80px 60px;
+}
+
+.info-card{
+    background:linear-gradient(145deg,#141428,#1c1c3a);
+    padding:40px;
+    border-radius:20px;
+    transition:0.4s;
+    box-shadow:0 0 25px rgba(0,240,255,0.1);
+}
+
+.info-card:hover{
+    transform:translateY(-15px);
+    box-shadow:0 0 40px rgba(0,240,255,0.4);
+}
+
+.info-card h2{
+    margin-bottom:20px;
+    color:#00f0ff;
+    font-size:28px;
+}
+
+.info-card p{
+    line-height:1.8;
+}
+
+.values-list{
+    margin-top:20px;
+}
+
+.values-list li{
+    margin:10px 0;
+    list-style:none;
+}
+
+.values-list li::before{
+    content:"✦ ";
+    color:#00f0ff;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<a href="index.html" class="logo">CromaChip</a>
+
+<nav>
+<a href="index.html">Inicio</a>
+<a href="productos.html">Productos</a>
+<a href="nosotros.html">Nosotros</a>
+<a href="contacto.html">Contacto</a>
+</nav>
+
+<div class="cart-icon">
+<a href="carrito.html">🛒</a>
+<span id="cart-count" class="cart-count">0</span>
+</div>
+
+</header>
+
+<section class="about-hero">
+<h1>Nuestra Esencia Tecnológica</h1>
+<p>Innovación que transforma espacios y redefine la decoración inteligente.</p>
+</section>
+
+<section class="cards-container">
+
+<!-- MISIÓN -->
+<div class="info-card">
+<h2>🚀 Misión</h2>
+<p>
+Impulsar la evolución de la decoración interior mediante el desarrollo
+de pinturas inteligentes con nanotecnología avanzada,
+creando espacios interactivos, personalizados y energéticamente eficientes.
+Nuestro compromiso es combinar diseño, tecnología y creatividad
+para ofrecer experiencias únicas en cada proyecto.
+</p>
+</div>
+
+<!-- VISIÓN -->
+<div class="info-card">
+<h2>🌍 Visión</h2>
+<p>
+Ser la empresa líder en innovación tecnológica aplicada a la decoración,
+revolucionando la manera en que las personas interactúan con sus espacios.
+Aspiramos a posicionarnos como referencia global en soluciones
+de pintura inteligente y diseño digital.
+</p>
+</div>
+
+<!-- VALORES -->
+<div class="info-card">
+<h2>💎 Valores</h2>
+<ul class="values-list">
+<li>Innovación constante</li>
+<li>Excelencia y calidad superior</li>
+<li>Sostenibilidad ambiental</li>
+<li>Compromiso con el cliente</li>
+<li>Creatividad tecnológica</li>
+<li>Integridad y responsabilidad</li>
+</ul>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 CromaChip - Tecnología y Diseño Inteligente</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

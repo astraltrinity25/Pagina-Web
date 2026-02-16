@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>CromaChip | Inicio</title>
+<link rel="stylesheet" href="style.css">
+<style>
+
+/* FONDO CON IMAGEN */
+.hero{
+    height:100vh;
+    background: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.8)),
+    url("88cf0c73-d0c7-42f3-af69-366c4da93730.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:800px;
+    font-size:18px;
+    line-height:1.6;
+}
+
+.info-section{
+    padding:80px 60px;
+    background:#0f0f1f;
+    text-align:center;
+}
+
+.info-section h2{
+    margin-bottom:30px;
+    color:#00f0ff;
+}
+
+.info-section p{
+    max-width:900px;
+    margin:auto;
+    line-height:1.8;
+}
+
+</style>
+</head>
+<script>
+  function revealOnScroll() {
+    const reveals = document.querySelectorAll(".reveal");
+
+    for (let i = 0; i < reveals.length; i++) {
+      const windowHeight = window.innerHeight;
+      const elementTop = reveals[i].getBoundingClientRect().top;
+      const elementVisible = 100;
+
+      if (elementTop < windowHeight - elementVisible) {
+        reveals[i].classList.add("active");
+      }
+    }
+  }
+
+  window.addEventListener("scroll", revealOnScroll);
+</script>
+
+<body>
+
+<header>
+<a href="index.html" class="logo">CromaChip</a>
+
+<nav>
+<a href="index.html">Inicio</a>
+<a href="productos.html">Productos</a>
+<a href="nosotros.html">Nosotros</a>
+<a href="contacto.html">Contacto</a>
+</nav>
+
+<div class="cart-icon">
+<a href="carrito.html">🛒</a>
+<span id="cart-count" class="cart-count">0</span>
+</div>
+
+</header>
+
+<section class="hero">
+
+  <div class="hero-content">
+    <h1 class="glow-text">La Tecnología del Color Inteligente</h1>
+
+    <p>
+      En CromaChip transformamos espacios comunes en experiencias visuales
+      futuristas gracias a nuestra innovadora nanotecnología.
+    </p>
+
+    <a href="productos.html" class="btn-primary">
+      Descubrir Productos
+    </a>
+  </div>
+
+</section>
+
+<section class="funciona">
+
+  <div class="funciona-container">
+
+    <h2>Cómo Funciona</h2>
+
+    <div class="funciona-grid">
+
+      <div class="funciona-card">
+        <div class="numero">01</div>
+        <h3>Análisis del Espacio</h3>
+        <p>
+          Evaluamos iluminación, dimensiones y estilo para diseñar
+          una solución personalizada.
+        </p>
+      </div>
+
+      <div class="funciona-card">
+        <div class="numero">02</div>
+        <h3>Aplicación Inteligente</h3>
+        <p>
+          Instalamos la pintura nanotecnológica con precisión
+          profesional y máxima durabilidad.
+        </p>
+      </div>
+
+      <div class="funciona-card">
+        <div class="numero">03</div>
+        <h3>Control Digital</h3>
+        <p>
+          El cliente gestiona colores y efectos desde una
+          aplicación móvil intuitiva.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<footer>
+<p>© 2026 CromaChip - Innovación en Decoración</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
